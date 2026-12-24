@@ -1,0 +1,6 @@
+nucleo/target/
+__pycache__/
+*.pyc
+/data
+*.safetensors
+treino_seguro/

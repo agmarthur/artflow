@@ -1,0 +1,23 @@
+[package]
+name = "artflow-nucleo"
+version = "0.1.0"
+edition = "2021"
+description = "Núcleo de cálculo do ArtFlow: RVV 1.0 + IME (SpacemiT X60) + multicore"
+
+[lib]
+name = "artflow"
+crate-type = ["cdylib"]
+
+[features]
+# Usado só no build de desenvolvimento (x86). Na placa o núcleo é no_std e fala direto com a glibc.
+std = []
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "debuginfo"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(rvv)"] }
