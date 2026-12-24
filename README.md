@@ -96,3 +96,7 @@ sem compilar nada nela. Precisa do Rust com o alvo `riscv64gc-unknown-linux-musl
 Só os núcleos 0 a 3 do K1 têm IME. Nos outros, o Linux da placa move a conta escondido para um que tem, por isso a biblioteca
 mede em qual núcleo a instrução rodou. Variáveis para forçar outro caminho: `ARTFLOW_SEM_IME=1`, `ARTFLOW_SEM_RVV=1`,
 `ARTFLOW_SEM_PROTECAO=1`.
+
+## Licença
+
+[MIT](LICENSE): pode usar, modificar e distribuir, mantendo o aviso de autoria.

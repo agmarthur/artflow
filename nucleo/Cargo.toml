@@ -2,6 +2,7 @@
 name = "artflow-nucleo"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Núcleo de cálculo do ArtFlow: RVV 1.0 + IME (SpacemiT X60) + multicore"
 
 [lib]
